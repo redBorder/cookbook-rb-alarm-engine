@@ -1,6 +1,11 @@
 cookbook-rb-alarm-engine CHANGELOG
 ===============
 
+## 0.0.5
+
+  - David Vanhoucke
+    - [7d11b09] add redis sentinel functionality
+
 ## 0.0.4
 
   - manegron
