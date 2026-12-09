@@ -10,6 +10,10 @@ action :add do
     group = new_resource.group
     rb_alarm_engine_config_dir = new_resource.rb_alarm_engine_config_dir
     redis_password = new_resource.redis_password
+    redis_url = new_resource.redis_url
+    redis_sentinel_addrs = new_resource.redis_sentinel_addrs
+    redis_sentinel_master = new_resource.redis_sentinel_master
+    redis_sentinel_password = new_resource.redis_sentinel_password
     internal_api_token = new_resource.internal_api_token.to_s.strip
     internal_api_token = rb_internal_api_token if internal_api_token.empty?
 
@@ -61,6 +65,10 @@ action :add do
       group group
       mode '0640'
       variables(
+        redis_url: redis_url,
+        redis_sentinel_addrs: redis_sentinel_addrs,
+        redis_sentinel_master: redis_sentinel_master,
+        redis_sentinel_password: redis_sentinel_password,
         redis_password: redis_password,
         internal_api_token: internal_api_token
       )
