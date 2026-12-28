@@ -1,6 +1,13 @@
 cookbook-rb-alarm-engine CHANGELOG
 ===============
 
+## 0.0.6
+
+  - Miguel Negrón
+    - [dcce78b] Merge pull request #8 from redBorder/feature/sbom
+  - manegron
+    - [dcce78b] Generate the SBOM and the vulnerability report of each release
+
 ## 0.0.5
 
   - David Vanhoucke
