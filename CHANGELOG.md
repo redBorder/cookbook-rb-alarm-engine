@@ -1,6 +1,13 @@
 cookbook-rb-alarm-engine CHANGELOG
 ===============
 
+## 0.0.7
+
+  - Miguel Negrón
+    - [ab29bb2] Merge pull request #9 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [9f9a862] Pin the CI tools and restrict the workflow token
+
 ## 0.0.6
 
   - Miguel Negrón
