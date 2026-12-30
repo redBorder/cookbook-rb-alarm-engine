@@ -1,6 +1,13 @@
 cookbook-rb-alarm-engine CHANGELOG
 ===============
 
+## 0.0.9
+
+  - Miguel Negrón
+    - [6ba63a6] Merge pull request #14 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [27b1ba3] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.0.8
 
   - Miguel Negrón
