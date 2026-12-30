@@ -1,6 +1,13 @@
 cookbook-rb-alarm-engine CHANGELOG
 ===============
 
+## 0.0.8
+
+  - Miguel Negrón
+    - [3d23dc3] Merge pull request #13 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [1aab9cd] Update the pinned actions to their Node 24 versions
+
 ## 0.0.7
 
   - Miguel Negrón
